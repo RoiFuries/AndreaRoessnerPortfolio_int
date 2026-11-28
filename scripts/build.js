@@ -52,6 +52,8 @@ function seoBlock(o) {
     '<meta name="description" content="' + esc(o.desc) + '">',
     '<link rel="canonical" href="' + url + '">',
     '<link rel="icon" href="' + o.base + 'assets/favicon.svg" type="image/svg+xml">',
+    '<link rel="icon" href="' + o.base + 'assets/favicon-48.png" type="image/png" sizes="48x48">',
+    '<link rel="apple-touch-icon" href="' + o.base + 'assets/apple-touch-icon.png">',
     '<meta property="og:type" content="' + (o.ogType || 'website') + '">',
     '<meta property="og:site_name" content="' + NAME + '">',
     '<meta property="og:title" content="' + esc(o.title) + '">',
@@ -135,7 +137,7 @@ writePage('contacto.html', function (html) {
 // links.html: link-in-bio page, kept out of the index
 writePage('links.html', function (html) {
   if (html.indexOf('name="robots"') === -1) {
-    html = html.replace(/(<meta name="description"[^>]*>)/, function (m) { return m + '\n<meta name="robots" content="noindex, follow">\n<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">'; });
+    html = html.replace(/(<meta name="description"[^>]*>)/, function (m) { return m + '\n<meta name="robots" content="noindex, follow">\n<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">\n<link rel="icon" href="assets/favicon-48.png" type="image/png" sizes="48x48">\n<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">'; });
   }
   return html;
 });
