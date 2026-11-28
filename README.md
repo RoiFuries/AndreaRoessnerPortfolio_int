@@ -132,7 +132,7 @@ images slow the site down and hurt Google ranking.
 > 🔎 **After editing `js/data.js`, run `node scripts/build.js` and commit the result.**
 > Without it, the new project has no page of its own and isn't in the sitemap.
 
-> ⚠️ Filenames are case-sensitive in production (GitHub Pages) even though
+> ⚠️ Filenames are case-sensitive on the production server (HostGator, Linux) even though
 > they aren't on Mac/Windows. If a photo only fails to load there, this is
 > almost always why.
 
@@ -281,8 +281,8 @@ Google.
 > 🔎 **Después de editar `js/data.js`, corre `node scripts/build.js` y haz commit del resultado.**
 > Sin eso, el proyecto nuevo no tiene página propia ni aparece en el sitemap.
 
-> ⚠️ Los nombres de archivo distinguen mayúsculas/minúsculas en producción
-> (GitHub Pages) aunque no en Mac/Windows. Si una foto no carga solo ahí, es
+> ⚠️ Los nombres de archivo distinguen mayúsculas/minúsculas en el servidor de producción
+> (HostGator, Linux) aunque no en Mac/Windows. Si una foto no carga solo ahí, es
 > casi siempre por esto.
 
 ---
