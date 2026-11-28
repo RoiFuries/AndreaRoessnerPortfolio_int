@@ -39,11 +39,11 @@
     { slug: 'baz', title: 'Baz', videoId: '1225141349', director: 'Audrey Laham', dop: 'Manuel Caballero AMC', category: 'commercials' },
     { slug: 'pepto-bismol', title: 'Pepto-Bismol', videoId: '1235150529', dop: 'Jordi Planell AMC', category: 'commercials' },
     { slug: 'price-travel', title: 'Price Travel', videoId: '1235145680', director: 'Poncho Aguilar', dop: 'Rocco Rodríguez AMC', category: 'commercials',
-      gallery: ['PriceTravel_Andrea_Roessner_1.png', 'PriceTravel_Andrea_Roessner_2.png', 'PriceTravel_Andrea_Roessner_3.png', 'PriceTravel_Andrea_Roessner_4.png', 'PriceTravel_Andrea_Roessner_5.png'] },
+      gallery: ['PriceTravel_Andrea_Roessner_1.jpg', 'PriceTravel_Andrea_Roessner_2.jpg', 'PriceTravel_Andrea_Roessner_3.jpg', 'PriceTravel_Andrea_Roessner_4.jpg', 'PriceTravel_Andrea_Roessner_5.jpg'] },
     { slug: 'gr-yaris-toyota', title: 'GR Yaris Toyota', videoId: '1228986255', director: 'Poncho Guerrero', dop: 'Rocco Rodríguez AMC', category: 'commercials',
       gallery: ['GRYarisToyota_1.jpg', 'GRYarisToyota_2.jpg', 'GRYarisToyota_3.jpg', 'GRYarisToyota_4.jpg'] },
     { slug: 'gayoso', title: 'Gayoso', videoId: '1235144504', director: 'Poncho Aguilar', dop: 'Rocco Rodríguez AMC', category: 'commercials',
-      gallery: ['Gayosso_Andrea_Roessner_1.png', 'Gayosso_Andrea_Roessner_2.png', 'Gayosso_Andrea_Roessner_3.png', 'Gayosso_Andrea_Roessner_4.png', 'Gayosso_Andrea_Roessner_5.png', 'Gayosso_Andrea_Roessner_6.png'] },
+      gallery: ['Gayosso_Andrea_Roessner_1.jpg', 'Gayosso_Andrea_Roessner_2.jpg', 'Gayosso_Andrea_Roessner_3.jpg', 'Gayosso_Andrea_Roessner_4.jpg', 'Gayosso_Andrea_Roessner_5.jpg', 'Gayosso_Andrea_Roessner_6.jpg'] },
     { slug: 'bineo', title: 'Bineo', videoId: '1225142102', director: 'Romarico Cibrian', dop: 'Rocco Rodríguez AMC', category: 'commercials' },
     { slug: 'monte-de-piedad', title: 'Monte De Piedad', videoId: '406009857', director: 'Hans Hoj', dop: 'Leo Calzoni', category: 'commercials' },
 
@@ -56,7 +56,7 @@
       gallery: ['ControlZ_2.jpg', 'ControlZ_3.jpg', 'ControlZ_4.jpg', 'ControlZ_5.jpg'] },
     { slug: 'el-sonido-de-las-celulas', title: 'El Sonido De Las Células', type: 'movie', videoId: '175774795', director: 'Martín Almilcar', dop: 'Rocco Rodríguez AMC', category: 'videoclips' },
     { slug: 'wave-to-earth', title: 'Wave To Earth', type: 'videoclip', song: 'Heaven And Hell', videoId: '1225139956', director: 'Maureen Hufnagel', dop: 'Leo Calzoni', category: 'videoclips',
-      gallery: ['WaveToEarth_1.jpg', 'WaveToEarth_2.jpg', 'WaveToEarth_3.jpg', 'WaveToEarth_4.jpg', 'WaveToEarth_5.jpg', 'WaveToEarth_6.jpg', 'WaveToEarth_7.png', 'WaveToEarth_8.jpg', 'WaveToEarth_9.jpg'] },
+      gallery: ['WaveToEarth_1.jpg', 'WaveToEarth_2.jpg', 'WaveToEarth_3.jpg', 'WaveToEarth_4.jpg', 'WaveToEarth_5.jpg', 'WaveToEarth_6.jpg', 'WaveToEarth_7.jpg', 'WaveToEarth_8.jpg', 'WaveToEarth_9.jpg'] },
 
     // Escenografías — sin videoId: el hero muestra un carrusel de fotos
     // en vez de video. Faltan director/DOP, avísame cuando los tengas.
