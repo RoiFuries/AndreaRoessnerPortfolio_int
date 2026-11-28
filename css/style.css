@@ -673,3 +673,6 @@ a.contact-grid__cell:hover { opacity: 0.55; }
 /* Fade-in on scroll utility */
 [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 0.8s ease, transform 0.8s ease; }
 [data-reveal].in-view { opacity: 1; transform: translateY(0); }
+
+/* Visually hidden, still readable by crawlers and screen readers. */
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }

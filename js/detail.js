@@ -1,7 +1,6 @@
 (function () {
   function getSlug() {
-    var params = new URLSearchParams(window.location.search);
-    return params.get('p') || (window.PROJECTS && window.PROJECTS[0].slug);
+    return document.body.getAttribute('data-slug') || (window.PROJECTS && window.PROJECTS[0].slug);
   }
 
   var project = null;
@@ -53,7 +52,7 @@
     srcs.forEach(function (src, i) {
       var img = document.createElement('img');
       img.src = src;
-      img.alt = '';
+      img.alt = project.title + ' — ' + (i + 1);
       if (i === 0) img.classList.add('active');
       img.addEventListener('click', function () { openLightbox(srcs, i); });
       host.appendChild(img);
@@ -124,7 +123,7 @@
       item.className = 'detail-gallery__item';
       var img = document.createElement('img');
       img.src = g.src;
-      img.alt = '';
+      img.alt = project.title + ' — ' + ((i % images.length) + 1);
       img.loading = 'lazy';
       item.appendChild(img);
       item.addEventListener('click', function () { openLightbox(srcs, i % images.length); });

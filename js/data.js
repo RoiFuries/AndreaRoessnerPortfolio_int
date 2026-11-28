@@ -89,7 +89,7 @@
 
   window.galleryImageSrc = function (project, file, base) {
     var folder = CATEGORY_IMG_FOLDER[project.category];
-    return (base || '../assets/img/') + folder + '/' + project.slug + '/' + file;
+    return (base || '../../assets/img/') + folder + '/' + project.slug + '/' + file;
   };
 
   window.vimeoBackgroundSrc = function (id) {

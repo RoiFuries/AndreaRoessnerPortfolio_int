@@ -9,7 +9,7 @@
       : window.PROJECTS;
     projects.forEach(function (p) {
       var a = document.createElement('a');
-      a.href = 'proyectos/template.html?p=' + encodeURIComponent(p.slug);
+      a.href = 'proyectos/' + p.slug + '/';
       a.className = 'project-card';
 
       var media = document.createElement('div');
@@ -25,7 +25,7 @@
       } else if (p.gallery && p.gallery.length) {
         var img = document.createElement('img');
         img.src = window.galleryImageSrc(p, p.gallery[0], 'assets/img/');
-        img.alt = '';
+        img.alt = p.title;
         img.loading = 'lazy';
         media.appendChild(img);
       }
