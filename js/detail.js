@@ -9,7 +9,6 @@
 
   function renderStatic() {
     project = window.getProjectBySlug(getSlug());
-    document.title = 'Andrea Roessner — ' + project.title;
 
     var titleEl = document.getElementById('detail-title');
     if (titleEl) titleEl.textContent = project.title;
