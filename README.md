@@ -83,6 +83,7 @@ python3 -m http.server 8000
 | `js/detail.js` | 🎬 Project detail (slug comes from `<body data-slug>`) — hero (video or photo carousel), gallery, slideshow-style lightbox |
 | `js/home.js` | 🏠 Home hero hover, animations |
 | `js/contact.js` | ✉️ Contact page logic |
+| `js/analytics.js` | 📊 Google Analytics 4 behind a cookie-consent banner (ES/EN/DE) — loaded on every page |
 
 </details>
 
@@ -159,6 +160,19 @@ titles and descriptions all live in `build.js`. `links.html` is
 
 ---
 
+## 📊 Analytics
+
+Google Analytics 4 (property ID at the top of `js/analytics.js`). It respects
+consent: until the visitor presses **Accept** on the cookie banner, no Google
+script is loaded and nothing is sent; **Decline** is remembered and never
+asks again. The choice lives in `localStorage` (`ar_consent`). Besides GA's
+automatic measurement (page views, scroll, outbound clicks to Instagram and
+Vimeo), `mailto:` clicks are sent as the `email_click` event. A link with the
+attribute `data-cookie-settings` reopens the banner. The script tag is added
+to every page by `scripts/build.js`, so new project pages get it too.
+
+---
+
 ## 🌍 Languages
 
 Custom translation engine, no dependencies, no `fetch` — works even when
@@ -231,6 +245,7 @@ python3 -m http.server 8000
 | `js/detail.js` | 🎬 Detalle de proyecto (el slug viene de `<body data-slug>`) — hero (video o carrusel de fotos), galería, lightbox tipo slideshow |
 | `js/home.js` | 🏠 Hover del hero, animaciones del home |
 | `js/contact.js` | ✉️ Lógica de la página de contacto |
+| `js/analytics.js` | 📊 Google Analytics 4 con aviso de cookies (ES/EN/DE) — se carga en todas las páginas |
 
 </details>
 
@@ -307,6 +322,20 @@ dominio, los títulos y las descripciones están todos en `build.js`.
 `links.html` es `noindex` a propósito. Tras publicar, registra el sitio en
 [Google Search Console](https://search.google.com/search-console) y envía
 `https://andrearoessner.com/sitemap.xml`.
+
+---
+
+## 📊 Analytics
+
+Google Analytics 4 (el ID de la propiedad está al inicio de
+`js/analytics.js`). Respeta el consentimiento: hasta que la persona pulsa
+**Aceptar** en el aviso de cookies no se carga ningún script de Google ni se
+envía nada; **Rechazar** se recuerda y no vuelve a preguntar. La elección
+vive en `localStorage` (`ar_consent`). Además de la medición automática de GA
+(vistas, scroll, clics de salida a Instagram y Vimeo), los clics a `mailto:`
+se envían como el evento `email_click`. Un enlace con el atributo
+`data-cookie-settings` vuelve a abrir el aviso. `scripts/build.js` agrega el
+script a todas las páginas, así que las de proyecto nuevas también lo llevan.
 
 ---
 

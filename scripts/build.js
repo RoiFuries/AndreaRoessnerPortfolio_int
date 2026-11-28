@@ -51,6 +51,7 @@ function seoBlock(o) {
     '<title>' + esc(o.title) + '</title>',
     '<meta name="description" content="' + esc(o.desc) + '">',
     '<link rel="canonical" href="' + url + '">',
+    '<script src="' + o.base + 'js/analytics.js" defer></script>',
     '<link rel="icon" href="' + o.base + 'assets/favicon.svg" type="image/svg+xml">',
     '<link rel="icon" href="' + o.base + 'assets/favicon-48.png" type="image/png" sizes="48x48">',
     '<link rel="apple-touch-icon" href="' + o.base + 'assets/apple-touch-icon.png">',
@@ -138,6 +139,9 @@ writePage('contacto.html', function (html) {
 writePage('links.html', function (html) {
   if (html.indexOf('name="robots"') === -1) {
     html = html.replace(/(<meta name="description"[^>]*>)/, function (m) { return m + '\n<meta name="robots" content="noindex, follow">\n<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">\n<link rel="icon" href="assets/favicon-48.png" type="image/png" sizes="48x48">\n<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">'; });
+  }
+  if (html.indexOf('js/analytics.js') === -1) {
+    html = html.replace('</head>', function () { return '<script src="js/analytics.js" defer></script>\n</head>'; });
   }
   return html;
 });
