@@ -88,7 +88,7 @@
   };
 
   window.galleryImageSrc = function (project, file, base) {
-    var folder = CATEGORY_IMG_FOLDER[project.category] || 'Template';
+    var folder = CATEGORY_IMG_FOLDER[project.category];
     return (base || '../assets/img/') + folder + '/' + project.slug + '/' + file;
   };
 
