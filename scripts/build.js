@@ -23,13 +23,13 @@ var galleryImageSrc = sandbox.window.galleryImageSrc;
 
 var CATS = {
   commercials: { file: 'comerciales.html', label: 'Comerciales', bg: 'assets/comerciales-bg_.jpg',
-    title: NAME + ' — Comerciales | Production Designer en México',
+    title: NAME + ' — Comerciales | Production Designer',
     desc: 'Proyectos de diseño de producción para comerciales de Andrea Roessner: Tonal, Upper Deck, Mabe, Doritos, Toyota, Price Travel y más.' },
   videoclips: { file: 'videoclips.html', label: 'Ficción y Videoclips', bg: 'assets/videoclips-bg_.jpg',
-    title: NAME + ' — Ficción y Videoclips | Production Designer en México',
+    title: NAME + ' — Ficción y Videoclips | Production Designer',
     desc: 'Diseño de producción para ficción, series y videoclips por Andrea Roessner: El Llamado, Road To A Million, Control Z, Wave To Earth y más.' },
   stagedesign: { file: 'escenografias.html', label: 'Escenografías', bg: 'assets/escenografias-bg_.jpg',
-    title: NAME + ' — Escenografías | Production Designer en México',
+    title: NAME + ' — Escenografías | Production Designer',
     desc: 'Escenografías y diseño de escenarios de Andrea Roessner: Corona Capital, Heaven And Hell, LOL Argentina, Leo Netflix y Mujeres Asesinas.' }
 };
 
@@ -92,7 +92,7 @@ writePage('index.html', function (html) {
   urls.push({ loc: SITE + '/', pri: '1.0' });
   return injectSeo(html, seoBlock({
     rel: '', base: '', image: HOME_OG,
-    title: NAME + ' — Production Designer en México | Comerciales, videoclips y escenografía',
+    title: NAME + ' — Production Designer en México',
     desc: 'Portafolio de Andrea Roessner, Production Designer en Ciudad de México: diseño de producción para comerciales, ficción, videoclips y escenografías.',
     jsonld: { '@context': 'https://schema.org', '@graph': [
       PERSON,
@@ -128,7 +128,7 @@ urls.push({ loc: SITE + '/contacto.html', pri: '0.6' });
 writePage('contacto.html', function (html) {
   return injectSeo(html, seoBlock({
     rel: 'contacto.html', base: '', image: HOME_OG,
-    title: NAME + ' — Contacto | Production Designer en México',
+    title: NAME + ' — Contacto | Production Designer',
     desc: 'Contacta a Andrea Roessner para proyectos de diseño de producción en comerciales, ficción, videoclips y escenografías. hello@andrearoessner.com',
     jsonld: { '@context': 'https://schema.org', '@type': 'ContactPage', url: SITE + '/contacto.html', about: { '@id': SITE + '/#person' } }
   }));
@@ -179,7 +179,7 @@ PROJECTS.forEach(function (p) {
 
   var html = template
     .replace('<!-- seo -->', function () { return seoBlock({ rel: rel, base: '../../', image: image, ogType: 'article',
-      title: p.title + ' — ' + c.label + ' | ' + NAME, desc: desc, jsonld: work }); })
+      title: (p.title + ' — ' + c.label + ' | ' + NAME).length > 60 ? p.title + ' | ' + NAME : p.title + ' — ' + c.label + ' | ' + NAME, desc: desc, jsonld: work }); })
     .replace('{{SLUG}}', p.slug)
     .replace('{{CATEGORY}}', p.category)
     .replace('{{TITLE}}', esc(p.title))
